@@ -1,0 +1,16 @@
+{
+  "name": "playwright-framework",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "npx playwright test",
+    "create-test-data": "npx ts-node --esm scripts/create-test-data.ts",
+    "create-login-data": "npx ts-node --esm scripts/create-login-data.ts"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.42.0",
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0",
+    "xlsx": "^0.18.5"
+  }
+}
